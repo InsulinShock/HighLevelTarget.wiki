@@ -15,6 +15,7 @@ Welcome to the HighLevelTarget wiki!
 11. Run `sudo .\scripts\configure_wsl_to_connect_to_docker.sh`.
 12. Run `sudo .\scripts\set_user_permissions.sh`.
 13. Validate configuration `docker info`. This will show a detailed report on the connection to the docker daemon.
+14. Fails on closing then opening the Ubuntu app again... something is being overwritten on start.
 
 
  
